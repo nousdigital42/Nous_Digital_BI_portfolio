@@ -1,0 +1,111 @@
+transaction_id,project_id,date,description,amount
+T001,P001,2024-01-05,Consultoría inicial,4550
+T002,P001,2024-01-15,Desarrollo Dashboard,10660
+T003,P002,2024-01-07,Integración de datos,5850
+T004,P002,2024-01-20,Entrega parcial,3900
+T005,P003,2024-02-05,Modelado Rutas,6500
+T006,P003,2024-02-20,Validación resultados,4160
+T007,P004,2024-02-10,Recopilación de datos,5200
+T008,P004,2024-03-01,Modelo inicial,9100
+T009,P005,2024-04-05,Dashboard Q2,7800
+T010,P005,2024-04-20,Reporte final,5850
+T011,P006,2024-04-06,Consolidación de datos,5200
+T012,P006,2024-04-25,Reporte financiero,6500
+T013,P007,2024-06-03,Análisis preliminar,4160
+T014,P007,2024-06-18,Informe final,6240
+T015,P008,2024-06-12,Modelado predictivo,9100
+T016,P008,2024-06-28,Validación resultados,8450
+T017,P009,2024-08-05,Optimización de rutas,7800
+T018,P009,2024-08-20,Reporte parcial,5850
+T019,P010,2024-08-08,Dashboard cultural,6760
+T020,P010,2024-09-01,Reporte final,6240
+T021,P011,2024-10-03,Desarrollo dashboard,9100
+T022,P011,2024-10-15,Entrega Q4,8450
+T023,P012,2024-10-07,Reporte preliminar,6240
+T024,P012,2024-11-01,Reporte final,6760
+T025,P013,2025-01-05,Modelado demanda,7800
+T026,P013,2025-01-18,Validación resultados,7150
+T027,P014,2025-01-12,Dashboard cultural,9100
+T028,P014,2025-01-28,Entrega final,9750
+T029,P015,2025-03-05,Análisis preliminar,5200
+T030,P015,2025-03-15,Informe final,5850
+T031,P016,2025-03-10,Modelado predictivo,9360
+T032,P016,2025-04-01,Validación resultados,8840
+T033,P017,2025-04-03,Optimización rutas,7800
+T034,P017,2025-04-20,Reporte parcial,6500
+T035,P018,2025-04-05,Dashboard Q1,8450
+T036,P018,2025-04-22,Entrega final,9100
+T037,P019,2025-06-01,Análisis preliminar,5460
+T038,P019,2025-06-15,Informe final,6240
+T039,P020,2025-06-05,Reporte preliminar,6500
+T040,P020,2025-06-25,Reporte final,6760
+T041,P021,2025-07-03,Dashboard Q3,9100
+T042,P021,2025-07-18,Entrega parcial,8840
+T043,P022,2025-07-10,Modelado predictivo,9360
+T044,P022,2025-08-01,Validación resultados,8970
+T045,P023,2025-10-03,Optimización rutas Q4,9750
+T046,P023,2025-10-18,Reporte parcial,9100
+T047,P024,2025-10-05,Dashboard cultural Q4,9360
+T048,P024,2025-11-01,Entrega final,9620
+T049,P025,2025-12-03,Análisis anual clientes,6500
+T050,P025,2025-12-15,Informe final,7150
+T051,P026,2025-12-05,Reporte preliminar cultural,7800
+T052,P026,2025-12-20,Reporte final anual,11700
+T053,P027,2024-01-06,Consultoría inicial,4550
+T054,P027,2024-01-10,Capacitación equipo,2600
+T055,P028,2024-01-12,Implementación Dashboard,5200
+T056,P028,2024-01-18,Revisión de datos,1950
+T057,P029,2024-02-02,Análisis de contenido,2340
+T058,P029,2024-02-10,Reporte mensual,1560
+T059,P030,2024-02-16,Recolección de datos museo,2860
+T060,P030,2024-02-20,Informe preliminar,1820
+T061,P031,2024-03-02,Implementación Dashboard Académico,4680
+T062,P031,2024-03-10,Capacitación docentes,1950
+T063,P032,2024-03-06,Modelo predictivo inicial,5200
+T064,P032,2024-03-15,Validación de datos,2340
+T065,P033,2024-04-02,Plan de campaña digital,3250
+T066,P033,2024-04-10,Análisis de métricas,1560
+T067,P034,2024-04-11,Implementación Dashboard Hotelero,4940
+T068,P034,2024-04-18,Capacitación staff,2080
+T069,P035,2024-05-02,Dashboard Académico Q1,4550
+T070,P035,2024-05-10,Revisión de resultados,1820
+T071,P036,2024-06-06,Optimización rutas Q2,3900
+T072,P036,2024-06-12,Informe preliminar,1560
+T073,P037,2024-06-11,Dashboard Operativo Q2,5200
+T074,P037,2024-06-18,Validación de KPIs,1950
+T075,P038,2024-07-02,Reporte Editorial Q2,2340
+T076,P038,2024-07-08,Revisión de contenido,1560
+T077,P039,2024-07-06,Estudio Museo Q2,2860
+T078,P039,2024-07-15,Informe final,1820
+T079,P040,2024-08-03,Dashboard Académico Q2,4680
+T080,P040,2024-08-10,Capacitación docente,1950
+T081,P041,2024-08-07,Modelo Predictivo Startup,5200
+T082,P041,2024-08-15,Validación de resultados,2340
+T083,P042,2024-09-02,Campaña Marketing Q2,3250
+T084,P042,2024-09-10,Análisis métricas,1560
+T085,P043,2024-09-06,Dashboard Hotelero Q2,4940
+T086,P043,2024-09-14,Capacitación staff,2080
+T087,P044,2024-10-02,Reporte Festival Cultural Q2,2860
+T088,P044,2024-10-10,Validación de datos,1820
+T089,P045,2024-10-06,Dashboard Ambiental Q2,4680
+T090,P045,2024-10-15,Revisión de indicadores,1950
+T091,P046,2024-11-02,Optimización Rutas Q3,3900
+T092,P046,2024-11-10,Informe preliminar,1560
+T093,P047,2024-11-06,Dashboard Operativo Q3,5200
+T094,P047,2024-11-15,Validación KPIs,1950
+T095,P048,2024-12-02,Reporte Editorial Q3,2340
+T096,P048,2024-12-10,Revisión contenido,1560
+T097,P049,2024-12-06,Modelo Predictivo Museo,2860
+T098,P049,2024-12-15,Informe final,1820
+T099,P050,2025-01-06,Dashboard Académico Q3,4550
+T100,P050,2025-01-15,Capacitación docentes,1820
+T101,P051,2025-01-11,Análisis de Ventas Startup,5200
+T102,P051,2025-01-20,Validación de datos,2340
+T103,P052,2025-03-02,Campaña Marketing Q1 2025,3250
+T104,P052,2025-03-10,Análisis métricas,1560
+T105,P053,2025-03-06,Dashboard Hotelero Q3,4940
+T106,P053,2025-03-15,Capacitación staff,2080
+T107,P054,2025-04-02,Informe Festival Cultural Q3,2860
+T108,P054,2025-04-10,Validación de datos,1820
+T109,P055,2025-04-06,Dashboard Ambiental Q3,4680
+T110,P055,2025-04-15,Revisión indicadores,1950

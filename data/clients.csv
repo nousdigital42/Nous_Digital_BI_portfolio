@@ -1,0 +1,11 @@
+client_id,client_name,industry,city,state,registration_date
+C001,Tranvías Guanajuato,Transporte,Guanajuato,GTO,2023-01-15
+C002,Awita de Chale,Cultural,San Luis de la Paz,GTO,2022-06-10
+C003,Editorial Estatal,Editorial,León,GTO,2024-03-05
+C004,Museo del Bajío,Cultural,León,GTO,2023-11-22
+C005,Universidad del Centro,Educación,Querétaro,QRO,2024-04-18
+C006,Startup Tech,Software,León,GTO,2023-07-12
+C007,Agencia Creativa,Marketing,San Miguel,GTO,2024-01-09
+C008,Hotel Colonial,Hospitalidad,Guanajuato,GTO,2023-08-25
+C009,Festival Cultural,Eventos,León,GTO,2024-05-02
+C010,ONG Ambiental,Social,Querétaro,QRO,2023-12-11

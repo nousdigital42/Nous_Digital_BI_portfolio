@@ -1,0 +1,56 @@
+project_id,client_id,project_name,project_type,start_date,end_date,status
+P001,C001,Dashboard Operativo Q1,BI,2024-01-01,2024-02-15,Completado
+P002,C002,Reporte Financiero Cultural Enero,Análisis,2024-01-05,2024-01-25,Completado
+P003,C001,Optimización Rutas Transporte,Data Science,2024-02-01,2024-03-10,Completado
+P004,C002,Modelo de Audiencia Cultural,Data Science,2024-02-05,2024-03-20,Completado
+P005,C001,Dashboard Operativo Q2,BI,2024-04-01,2024-05-15,Completado
+P006,C002,Reporte Financiero Cultural Febrero,Análisis,2024-04-05,2024-04-25,Completado
+P007,C001,Análisis de Clientes,Análisis,2024-06-01,2024-06-20,Completado
+P008,C002,Modelo Predictivo de Eventos,Data Science,2024-06-10,2024-07-30,En curso
+P009,C001,Optimización Rutas Q3,Data Science,2024-08-01,2024-09-15,En curso
+P010,C002,Dashboard Cultural Q2,BI,2024-08-05,2024-09-20,En curso
+P011,C001,Dashboard Operativo Q4,BI,2024-10-01,2024-11-15,Planeado
+P012,C002,Reporte Cultural Q3,Análisis,2024-10-05,2024-11-20,Planeado
+P013,C001,Modelo de Demanda Transporte,Data Science,2025-01-01,2025-02-15,Planeado
+P014,C002,Dashboard Cultural Q4,BI,2025-01-10,2025-02-28,Planeado
+P015,C001,Análisis Clientes Q1,Análisis,2025-03-01,2025-03-20,Planeado
+P016,C002,Modelo Predictivo Eventos 2025,Data Science,2025-03-10,2025-04-30,Planeado
+P017,C001,Optimización Rutas Q2 2025,Data Science,2025-04-01,2025-05-15,Planeado
+P018,C002,Dashboard Cultural Q1 2025,BI,2025-04-05,2025-05-20,Planeado
+P019,C001,Análisis Clientes Q2 2025,Análisis,2025-06-01,2025-06-20,Planeado
+P020,C002,Reporte Cultural Q2 2025,Análisis,2025-06-05,2025-06-25,Planeado
+P021,C001,Dashboard Operativo Q3 2025,BI,2025-07-01,2025-08-15,Planeado
+P022,C002,Modelo Predictivo Eventos Q3 2025,Data Science,2025-07-10,2025-08-30,Planeado
+P023,C001,Optimización Rutas Q4 2025,Data Science,2025-10-01,2025-11-15,Planeado
+P024,C002,Dashboard Cultural Q4 2025,BI,2025-10-05,2025-11-20,Planeado
+P025,C001,Informe de Clientes Anual,Análisis,2025-12-01,2025-12-20,Planeado
+P026,C002,Reporte Cultural Anual,Análisis,2025-12-05,2025-12-25,Planeado
+P027,C009,Optimización Rutas Urbanas Q1,Data Science,2024-01-05,2024-02-20,Completado
+P028,C009,Dashboard Operativo Q1,BI,2024-01-10,2024-02-25,Completado
+P029,C003,Reporte Editorial Mensual,Análisis,2024-02-01,2024-02-28,Completado
+P030,C004,Estudio de Visitantes Museo,Data Science,2024-02-15,2024-03-30,Completado
+P031,C005,Dashboard Académico Q1,BI,2024-03-01,2024-04-15,Completado
+P032,C006,Modelo Predictivo Ventas,Data Science,2024-03-05,2024-04-20,Completado
+P033,C007,Campaña Marketing Digital,Análisis,2024-04-01,2024-04-25,Completado
+P034,C009,Dashboard Hotelero Q1,BI,2024-04-10,2024-05-20,Completado
+P035,C001,Dashboard Operativo Q2,BI,2024-06-05,2024-07-20,En curso
+P036,C002,Modelo Predictivo Eventos,Data Science,2024-06-10,2024-07-30,En curso
+P037,C003,Análisis de Contenidos Editoriales,Análisis,2024-07-01,2024-07-25,En curso
+P038,C004,Optimización Experiencia Visitante,Data Science,2024-07-05,2024-08-15,En curso
+P039,C005,Dashboard Académico Q2,BI,2024-08-01,2024-09-15,En curso
+P040,C006,Informe de Performance Startup,Análisis,2024-08-05,2024-09-10,En curso
+P041,C007,Modelo de Impacto de Campaña,Data Science,2024-09-01,2024-09-25,En curso
+P042,C008,Dashboard Hotelero Q2,BI,2024-09-05,2024-10-15,En curso
+P043,C009,Reporte Festival Cultural Q2,Análisis,2024-10-01,2024-10-20,Planeado
+P044,C010,Dashboard Ambiental Q2,BI,2024-10-05,2024-10-25,Planeado
+P045,C001,Optimización Rutas Q3,Data Science,2024-11-01,2024-11-20,Planeado
+P046,C002,Dashboard Operativo Q3,BI,2024-11-05,2024-11-25,Planeado
+P047,C003,Reporte Editorial Q3,Análisis,2024-12-01,2024-12-20,Planeado
+P048,C004,Modelo Predictivo Museo,Data Science,2024-12-05,2024-12-25,Planeado
+P049,C005,Dashboard Académico Q3,BI,2025-01-05,2025-02-15,Planeado
+P050,C006,Análisis de Ventas Startup,Análisis,2025-01-10,2025-02-28,Planeado
+P051,C007,Campaña Marketing Q1 2025,Análisis,2025-03-01,2025-03-20,Planeado
+P052,C008,Dashboard Hotelero Q3 2025,BI,2025-03-05,2025-04-20,Planeado
+P053,C009,Informe Festival Cultural Q3,Análisis,2025-04-01,2025-04-25,Planeado
+P054,C010,Dashboard Ambiental Q3,BI,2025-04-05,2025-05-15,Planeado
+P055,C001,Dashboard Operativo Q4,BI,2025-06-01,2025-07-15,Planeado
